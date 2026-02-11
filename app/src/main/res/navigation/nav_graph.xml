@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <!-- Dashboard -->
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.trackspends.ui.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <!-- Transactions -->
+    <fragment
+        android:id="@+id/nav_transactions"
+        android:name="com.example.trackspends.ui.TransactionsFragment"
+        android:label="Transactions"
+        tools:layout="@layout/activity_transaction_input" />
+
+    <!-- Budget -->
+    <fragment
+        android:id="@+id/nav_budget"
+        android:name="com.example.trackspends.ui.BudgetFragment"
+        android:label="Budget"
+        tools:layout="@layout/activity_budget" />
+
+    <!-- Analytics -->
+    <fragment
+        android:id="@+id/nav_analytics"
+        android:name="com.example.trackspends.ui.AnalyticsFragment"
+        android:label="Analytics"
+        tools:layout="@layout/activity_analytics" />
+</navigation>

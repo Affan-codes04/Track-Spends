@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022281145570",
+    "project_id": "trackspends",
+    "storage_bucket": "trackspends.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022281145570:android:271b9cd408921e02f892bb",
+        "android_client_info": {
+          "package_name": "com.example.trackspends"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYlZLgPt1-T83wI75Nhtc3jSn0-fz3gG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

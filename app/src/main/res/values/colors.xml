@@ -1,0 +1,50 @@
+<resources>
+    <!-- 🌈 Primary Brand Colors -->
+    <color name="primary_green">#00A86B</color>      <!-- Main accent (for FAB, highlights) -->
+    <color name="secondary_green">#00C978</color>    <!-- Gradient lighter shade -->
+    <color name="purple_500">#7E57C2</color>         <!-- Accent button color -->
+    <color name="purple_700">#5E35B1</color>         <!-- Darker shade for toolbar/status -->
+    <color name="purple_200">#CE93D8</color>         <!-- Light variant -->
+    <color name="teal_700">#00796B</color>           <!-- Secondary accent -->
+    <color name="amber_600">#FFA000</color>          <!-- Highlight color (e.g., import button) -->
+
+    <color name="white">#FFFFFF</color>
+    <color name="gray_light">#F2F2F2</color>
+
+    <color name="primary_green_translucent">#2200A86B</color>
+
+    <!-- 🧩 Category Colors -->
+    <color name="food_color">#FF7043</color>          <!-- Orange -->
+    <color name="shopping_color">#42A5F5</color>      <!-- Blue -->
+    <color name="pharmacy_color">#66BB6A</color>      <!-- Green -->
+    <color name="bills_color">#AB47BC</color>         <!-- Violet -->
+    <color name="subscriptions_color">#29B6F6</color> <!-- Cyan -->
+    <color name="travel_color">#FFCA28</color>        <!-- Yellow -->
+    <color name="groceries_color">#8BC34A</color>     <!-- Light Green -->
+    <color name="income_color">#4CAF50</color>        <!-- Dark Green -->
+    <color name="upi_transfer_color">#26A69A</color>  <!-- Teal -->
+    <color name="misc_color">#9E9E9E</color>          <!-- Gray -->
+
+    <!-- 🧱 Background & Text -->
+    <color name="background_light">#FAFAFA</color>    <!-- Light page background -->
+    <color name="background_card">#FFFFFF</color>     <!-- Card background -->
+    <color name="text_primary">#212121</color>        <!-- Main text color -->
+    <color name="text_secondary">#757575</color>      <!-- Secondary text color -->
+    <color name="divider">#E0E0E0</color>             <!-- Divider lines -->
+
+    <!-- ❤️ Spending & Budget Colors -->
+    <color name="red_dark">#D32F2F</color>            <!-- Strong red for negative/spent -->
+    <color name="gray_dark">#555555</color>           <!-- Neutral gray for limit text -->
+
+    <!-- 🔄 Progress/Indicators -->
+    <color name="green">#4CAF50</color>               <!-- Success/positive -->
+    <color name="yellow">#FFEB3B</color>              <!-- Warning -->
+    <color name="red">#F44336</color>                 <!-- Alert/danger -->
+
+    <!-- ⚙️ Bottom Nav & Ripple -->
+    <color name="nav_item_active">#00A86B</color>     <!-- Active icon/text color -->
+    <color name="nav_item_inactive">#9E9E9E</color>   <!-- Inactive icon/text color -->
+
+    <!-- Ripple / Press effect -->
+    <color name="ripple_green">#1A00A86B</color>      <!-- Transparent green ripple -->
+</resources>

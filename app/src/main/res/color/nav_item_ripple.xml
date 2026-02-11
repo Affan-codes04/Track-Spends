@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pressed / touched state: translucent green -->
+    <item android:state_pressed="true" android:color="#3300A86B" />
+    <!-- Focused state (optional) -->
+    <item android:state_focused="true" android:color="#2200A86B" />
+    <!-- Default (transparent) -->
+    <item android:color="@android:color/transparent" />
+</selector>
